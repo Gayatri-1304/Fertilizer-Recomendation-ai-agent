@@ -11,7 +11,7 @@ scaler = joblib.load("scaler.pkl")
 rf_model = joblib.load("random_forest_fertilizer_model.pkl")
 
 
-st.title("🌱 Fertilizer Recommendation Agent")
+st.title("🌱 Intelligent Fertilizer Recommendation Using Machine Learning")
 
 st.write("Enter farm details below:")
 
